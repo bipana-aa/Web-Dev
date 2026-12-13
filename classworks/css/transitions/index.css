@@ -3,8 +3,9 @@
     height: 50px;
     background-color: aqua;
     transition-duration: 1s;
-    transition-property: border-radius background-color;
-    /* transition-timing-function: ease-in: */
+    transition-delay: 0.5s;
+    transition-property: border-radius;
+    transition-timing-function: ease-in;
 }
 
 .box:hover {
