@@ -1,0 +1,13 @@
+.nav_container{
+    background-color: black;
+    height: 100px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav_item{
+    color: white;
+    font-size: 32px;
+}

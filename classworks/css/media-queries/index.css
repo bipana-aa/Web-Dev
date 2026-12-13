@@ -1,0 +1,23 @@
+.container{
+    background: red;
+    width: 100%;
+    height: 100px;
+}
+/*width <= 400px */
+
+@media (max-width:400px){
+    .container{
+        background-color: yellow;
+    }
+}
+/*400px =>bg yellow */
+/* 401px . 800px => green */
+
+
+/* width >=401px */
+/* width >=800px */
+@media (min-width:401px) and (max-width:800px) {
+    .container {
+        background-color: green;
+    }
+}
